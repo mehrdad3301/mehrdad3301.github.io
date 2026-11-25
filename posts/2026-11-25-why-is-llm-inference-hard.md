@@ -7,7 +7,7 @@ math: true
 
 When I first heard about inference engines, like vLLM, I wondered what makes inference so challenging. That's why I decided to learn more about LLM inference from a systems perspective. If you already know how transformers work, then this is a fun topic to explore. In case you don't, I recommend watching [this awesome YouTube video by 3Blue1Brown](https://www.youtube.com/watch?v=eMlx5fFNoYc). In this blog post you'll learn about KV cache, paged attention, continuous batching and flash attention. Let's get started! 
 ## Attention Revisited
-Let's briefly recap what happens in the attention layer when an LLM is prompted with something like "Edward Dijkstra was a dutch computer scientist who". First, the keys and the queries are calculated from token embeddings and the attention scores are derived as follows:  
+Let's briefly recap what happens in the attention layer when an LLM is prompted with something like "Edsger Dijkstra was a dutch computer scientist who". First, the keys and the queries are calculated from token embeddings and the attention scores are derived as follows:  
 
 <img class="plan wide" src="assets/llm-attention-matrix.svg" alt="Attention score matrix for the prompt, with queries as rows and keys as columns">
 

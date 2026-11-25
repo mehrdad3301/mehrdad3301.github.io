@@ -4,7 +4,7 @@
 <text x="30" y="68" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" fill="#64748b">The new token’s output is the sum of every value vector, each weighted by that token’s attention score</text>
 <text x="190" y="130" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">score from “made”</text>
 <text x="470" y="130" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">value vector v (4 dims shown)</text>
-<text x="176" y="201.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">Edward</text>
+<text x="176" y="201.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">Edsger</text>
 <rect x="190" y="170" width="70" height="50" rx="6" fill="#f59e0b" fill-opacity="0.79"/>
 <text x="225.0" y="198.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#172033">0.29</text>
 <text x="300" y="201.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" fill="#64748b">×</text>
