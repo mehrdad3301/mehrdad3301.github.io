@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520">
+<rect width="940" height="520" fill="#f8f8f8"/>
+<line x1="100" y1="20" x2="900" y2="20" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+<text x="910" y="25" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">time</text>
+<text x="86" y="73.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 1</text>
+<rect x="100" y="50" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="50" width="198" height="34" rx="6" fill="#3b82f6" fill-opacity="0.85"/>
+<text x="200.0" y="73.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">A</text>
+<rect x="581" y="50" width="238" height="34" rx="6" fill="#ef4444" fill-opacity="0.85"/>
+<text x="700.0" y="73.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">E</text>
+<text x="86" y="113.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 2</text>
+<rect x="100" y="90" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="90" width="478" height="34" rx="6" fill="#8b5cf6" fill-opacity="0.85"/>
+<text x="340.0" y="113.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">B</text>
+<rect x="581" y="90" width="278" height="34" rx="6" fill="#06b6d4" fill-opacity="0.85"/>
+<text x="720.0" y="113.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">F</text>
+<text x="86" y="153.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 3</text>
+<rect x="100" y="130" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="130" width="118" height="34" rx="6" fill="#10b981" fill-opacity="0.85"/>
+<text x="160.0" y="153.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">C</text>
+<rect x="581" y="130" width="158" height="34" rx="6" fill="#ec4899" fill-opacity="0.85"/>
+<text x="660.0" y="153.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">G</text>
+<text x="86" y="193.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 4</text>
+<rect x="100" y="170" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="170" width="318" height="34" rx="6" fill="#f59e0b" fill-opacity="0.85"/>
+<text x="260.0" y="193.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">D</text>
+<rect x="581" y="170" width="198" height="34" rx="6" fill="#84cc16" fill-opacity="0.85"/>
+<text x="680.0" y="193.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">H</text>
+<text x="500.0" y="244" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Static batching</text>
+<text x="86" y="323.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 1</text>
+<rect x="100" y="300" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="300" width="198" height="34" rx="6" fill="#3b82f6" fill-opacity="0.85"/>
+<text x="200.0" y="323.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">A</text>
+<rect x="301" y="300" width="238" height="34" rx="6" fill="#ef4444" fill-opacity="0.85"/>
+<text x="420.0" y="323.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">E</text>
+<text x="86" y="363.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 2</text>
+<rect x="100" y="340" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="340" width="478" height="34" rx="6" fill="#8b5cf6" fill-opacity="0.85"/>
+<text x="340.0" y="363.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">B</text>
+<text x="86" y="403.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 3</text>
+<rect x="100" y="380" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="380" width="118" height="34" rx="6" fill="#10b981" fill-opacity="0.85"/>
+<text x="160.0" y="403.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">C</text>
+<rect x="221" y="380" width="278" height="34" rx="6" fill="#06b6d4" fill-opacity="0.85"/>
+<text x="360.0" y="403.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">F</text>
+<rect x="501" y="380" width="198" height="34" rx="6" fill="#84cc16" fill-opacity="0.85"/>
+<text x="600.0" y="403.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">H</text>
+<text x="86" y="443.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b">slot 4</text>
+<rect x="100" y="420" width="800" height="34" rx="6" fill="#f1f5f9"/>
+<rect x="101" y="420" width="318" height="34" rx="6" fill="#f59e0b" fill-opacity="0.85"/>
+<text x="260.0" y="443.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">D</text>
+<rect x="421" y="420" width="158" height="34" rx="6" fill="#ec4899" fill-opacity="0.85"/>
+<text x="500.0" y="443.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">G</text>
+<text x="500.0" y="494" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Continuous batching</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="370" viewBox="0 0 1260 370">
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f8f8f8"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cbd5e1" stroke-width="3"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef4444"/></marker></defs>
+<rect width="1260" height="370" fill="#f8f8f8"/>
+<line x1="590" y1="30" x2="590" y2="340" stroke="#e2e8f0" stroke-width="2"/>
+<path d="M70 46 v-8 H550 v8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="310.0" y="28" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">max_seq_len = 2048</text>
+<rect x="70" y="60" width="480" height="44" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="70" y="60" width="240.0" height="44" rx="6" fill="#3b82f6" fill-opacity="0.85"/>
+<text x="322.0" y="88.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#172033">t = 1024</text>
+<text x="56" y="89.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#3b82f6">A</text>
+<rect x="70" y="112" width="480" height="44" rx="6" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="70" y="112" width="23.4375" height="44" rx="6" fill="#8b5cf6" fill-opacity="0.85"/>
+<text x="105.4375" y="140.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#172033">t = 100</text>
+<text x="56" y="141.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#8b5cf6">B</text>
+<rect x="70" y="164" width="480" height="44" rx="6" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="70" y="164" width="117.1875" height="44" rx="6" fill="#10b981" fill-opacity="0.85"/>
+<text x="199.1875" y="192.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#172033">t = 500</text>
+<text x="56" y="193.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#10b981">C</text>
+<rect x="210.0" y="250" width="200" height="44" rx="6" fill="#ef4444" fill-opacity="0.12" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="310.0" y="278.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#dc2626">D</text>
+<line x1="310.0" y1="246" x2="310.0" y2="216" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+<text x="324.0" y="228" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#dc2626">can’t fit</text>
+<text x="640" y="100" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">GPU memory for the KV cache</text>
+<rect x="641" y="112" width="110" height="44" rx="6" fill="#3b82f6" fill-opacity="0.85"/>
+<text x="696.0" y="141.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">A</text>
+<rect x="753" y="112" width="68" height="44" rx="6" fill="url(#h)" stroke="#cbd5e1"/>
+<rect x="823" y="112" width="110" height="44" rx="6" fill="#8b5cf6" fill-opacity="0.85"/>
+<text x="878.0" y="141.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">B</text>
+<rect x="935" y="112" width="82" height="44" rx="6" fill="url(#h)" stroke="#cbd5e1"/>
+<rect x="1019" y="112" width="110" height="44" rx="6" fill="#10b981" fill-opacity="0.85"/>
+<text x="1074.0" y="141.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">C</text>
+<rect x="1131" y="112" width="68" height="44" rx="6" fill="url(#h)" stroke="#cbd5e1"/>
+<rect x="836.0" y="250" width="140" height="44" rx="6" fill="#ef4444" fill-opacity="0.12" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="906" y="278.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#dc2626">D</text>
+<line x1="906" y1="246" x2="906" y2="164" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+<text x="920" y="228" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#dc2626">can’t fit</text>
+<text x="310.0" y="338" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Internal fragmentation</text>
+<text x="920" y="338" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">External fragmentation</text>
+</svg>

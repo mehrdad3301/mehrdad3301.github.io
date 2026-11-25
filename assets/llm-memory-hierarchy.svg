@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" fill="#f8f8f8"/>
+<polygon points="300.0,40 300.0,40 384.11764705882354,150 215.88235294117646,150" fill="#f59e0b" fill-opacity="0.85" stroke="#f8f8f8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="352.05882352941177" y1="95.0" x2="620" y2="95.0" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="300.0" y="111.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">SRAM</text>
+<text x="640" y="91.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#172033">19 TB/s</text>
+<text x="640" y="117.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" fill="#64748b">20 MB</text>
+<polygon points="212.8235294117647,154 387.1764705882353,154 475.88235294117646,270 124.11764705882354,270" fill="#3b82f6" fill-opacity="0.85" stroke="#f8f8f8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="441.52941176470586" y1="212.0" x2="620" y2="212.0" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="300.0" y="218.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">HBM (GPU memory)</text>
+<text x="640" y="208.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#172033">1.5 TB/s</text>
+<text x="640" y="234.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" fill="#64748b">40 GB</text>
+<polygon points="121.05882352941177,274 478.94117647058823,274 560.0,380 40.0,380" fill="#94a3b8" fill-opacity="0.85" stroke="#f8f8f8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="529.4705882352941" y1="327.0" x2="620" y2="327.0" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="300.0" y="333.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">CPU DRAM</text>
+<text x="640" y="323.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#172033">12.8 GB/s</text>
+<text x="640" y="349.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" fill="#64748b">> 1 TB</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<line x1="22" y1="360" x2="22" y2="60" stroke="#64748b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="38" y="210" transform="rotate(-90 38 210)" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">faster, smaller</text>
+</svg>

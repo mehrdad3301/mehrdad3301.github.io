@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f8">
+  <title>Why is LLM inference hard? — Mehrdad A. Mahabadi</title>
+  <meta name="description" content="KV cache, paged attention, continuous batching and flash attention, from a systems perspective.">
+  <link rel="canonical" href="https://mehrdadmahabadi.com/blog/why-is-llm-inference-hard.html">
+  <meta property="og:site_name" content="Mehrdad Aksari Mahabadi">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why is LLM inference hard?">
+  <meta property="og:description" content="KV cache, paged attention, continuous batching and flash attention, from a systems perspective.">
+  <meta property="og:url" content="https://mehrdadmahabadi.com/blog/why-is-llm-inference-hard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Why is LLM inference hard?">
+  <meta name="twitter:description" content="KV cache, paged attention, continuous batching and flash attention, from a systems perspective.">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why is LLM inference hard?", "description": "KV cache, paged attention, continuous batching and flash attention, from a systems perspective.", "datePublished": "2026-11-25", "url": "https://mehrdadmahabadi.com/blog/why-is-llm-inference-hard.html", "author": {"@type": "Person", "name": "Mehrdad Aksari Mahabadi", "url": "https://mehrdadmahabadi.com/"}}</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script data-goatcounter="https://makmahabadi.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site">
+      <a href="../index.html">Home</a>
+      <a href="index.html" aria-current="page">Blog</a>
+    </nav>
+    <main id="content" class="prose">
+    <article>
+      <p class="post-date">November 25, 2026</p>
+      <h1>Why is LLM inference hard?</h1>
+      <p>When I first heard about inference engines, like vLLM, I wondered what makes inference so challenging. That&rsquo;s why I decided to learn more about LLM inference from a systems perspective. If you already know how transformers work, then this is a fun topic to explore. In case you don&rsquo;t, I recommend watching <a href="https://www.youtube.com/watch?v=eMlx5fFNoYc">this awesome YouTube video by 3Blue1Brown</a>. In this blog post you&rsquo;ll learn about KV cache, paged attention, continuous batching and flash attention. Let&rsquo;s get started! </p>
+<h2>Attention Revisited</h2>
+<p>Let&rsquo;s briefly recap what happens in the attention layer when an LLM is prompted with something like &ldquo;Edward Dijkstra was a dutch computer scientist who&rdquo;. First, the keys and the queries are calculated from token embeddings and the attention scores are derived as follows:  </p>
+<p><img class="plan wide" src="../assets/llm-attention-matrix.svg" alt="Attention score matrix for the prompt, with queries as rows and keys as columns"></p>
+<p>For simplicity, we consider only a single head. The first forward pass, called <strong>prefill</strong>, processes the whole prompt at once and fills in the entire attention matrix. From then on, in the <strong>decode</strong> phase, each new token adds just a single row. </p>
+<p><img class="plan wide" src="../assets/llm-attention-matrix-decode.svg" alt="Attention score matrix after decoding one more token, which adds a single new row"></p>
+<p>We now know how much &ldquo;made&rdquo; attends to each earlier token, we use these scores to take a weighted sum of the value vectors, and update the embedding for &ldquo;made&rdquo;. </p>
+<p><img class="plan wide" src="../assets/llm-attention-values.svg" alt="Attention scores of the new token used as weights over the value vectors"></p>
+<p>With attention revisited, let&rsquo;s take a look at some of the systems challenged involved. </p>
+<h2>KV cache</h2>
+<p>LLMs generate one token at a time. At every decode step, the keys and the values of all earlier tokens, whether they came from the prompt or were generated, are exactly the same as in the previous step. Recomputing them would be wasted work. So inference engines compute them once, store them, and reuse them in every later step. This is the <strong>KV cache</strong>.</p>
+<p>But LLMs don&rsquo;t know in advance how many tokens they will generate when prompted. How are we gonna know the amount of space needed for the KV cache in that case? We can assume we know the maximum sequence length, and reserve all that space, but if the generated sequence happens to be much shorter, we&rsquo;ve wasted GPU memory, a scarce resource! This is what is known as <strong>internal fragmentation</strong>. Moreover, inference engines serve many requests at once, each with its own cache. Requests finish at different times and leave gaps in memory. The total free space may be enough for a new request, but not in one contiguous piece. This creates <strong>external fragmentation!</strong></p>
+<p><img class="plan wide" src="../assets/llm-kv-fragmentation.svg" alt="Internal and external fragmentation of the KV cache"></p>
+<h2>Paged attention</h2>
+<p>To alleviate these problems, inference engines borrow an idea from operating systems. Remember that in an OS, each process assumes it has a large, contiguous memory starting at address 0, and the OS maps these virtual addresses to physical memory, which can be scattered anywhere.</p>
+<p><strong>Paged attention</strong> applies the same idea to the KV cache. The cache is split into small fixed-size blocks (for example 16 tokens each). Each request sees a contiguous sequence of logical blocks, and a block table maps each one to a physical block wherever there is space. Blocks are allocated only when needed, so we don&rsquo;t need to know the maximum length in advance, and the blocks don&rsquo;t have to be next to each other. The attention computation is modified to follow the block table when it reads keys and values.</p>
+<p><img class="plan wide" src="../assets/llm-paged-attention.svg" alt="Paged attention: logical blocks of each request mapped to scattered physical blocks"></p>
+<p>We briefly said that inference engines run multiple requests at a time. Next let&rsquo;s understand why that is the case, and what are the ways around it. </p>
+<h2>Static and continuous batching</h2>
+<p>LLMs can be hundreds of gigabytes in size, and at every decode step, each weight has to be read from GPU memory into the compute cores. But GPUs are much better at doing math than at moving data. For instance, a H100 can do roughly <strong>1000 TFLOPs</strong> but can read only <strong>3.3 TB/s</strong> from memory, meaning that in the time it takes to read a single byte, it can do around 300 floating-point operations!</p>
+<p>Now consider a single request. Every weight we read is used for just one token, which is roughly one operation per byte instead of the 300 the GPU could handle. For an 8B model, reading the weights takes about 5 ms, while the actual math takes about 0.02 ms. The GPU spends almost all of its time waiting for memory instead of computing. We say that decoding is <strong>memory-bound</strong>.</p>
+<p>Reading the weights is the expensive part, so let&rsquo;s read them once and use them for many requests at the same time. This is <strong>batching</strong>. With 32 requests in a batch, a decode step reads the same weights and does 32 times more useful work, so it takes about as long as before, but produces 32 tokens instead of one.</p>
+<p>There are two ways to batch requests. In <strong>static batching</strong>, we start with a fixed set of requests and keep running decode steps until all of them are finished, then start the next batch. The problem is that requests don&rsquo;t finish at the same time. The ones that finish early leave their slots empty until the longest request is done, and the requests waiting in the queue can&rsquo;t start. In <strong>continuous batching</strong>, the batch is re-evaluated after every decode step: as soon as a request finishes, it is replaced by one from the queue, so no slot sits idle.</p>
+<p><img class="plan wide" src="../assets/llm-batching.svg" alt="Timelines comparing static batching and continuous batching"></p>
+<p>There is a catch, though. The weights are shared by all requests in the batch, but the KV cache is not, since every request has its own. So the batch size is limited by how much GPU memory is left for KV caches, and with continuous batching, caches are constantly allocated and freed as requests come and go. This is exactly why the memory management of paged attention matters.</p>
+<p>Memory traffic turns out to matter inside the attention computation itself during prefill, which brings us to flash attention.</p>
+<h2>Flash attention</h2>
+<p>In the naive implementation of attention, the following four steps are run separately: </p>
+<ul>
+<li>the score matrix is calculated: \(S = \dfrac{QK^\top}{\sqrt{d}}\)</li>
+<li>masking is applied, so that a token cannot attend to the tokens after it: \(S_{ij} = -\infty\) for \(j &gt; i\)</li>
+<li>softmax is applied to each row to normalize the scores between 0 and 1: \(P_{ij} = \dfrac{e^{S_{ij}}}{\sum_k e^{S_{ik}}}\)</li>
+<li>the attention scores are used to update the value embeddings: \(O = PV\)</li>
+</ul>
+<p>Each steps runs a separate GPU kernel and writes out the results to GPU memory (HBM) and next steps read them back from HBM to the faster SRAM in GPU to do the computations. There are several problems here. For starters HBM is much slower than SRAM and the computations done in between, for instance masking and  softmax, are not computationally intensive so we are once again bounded by the memory! </p>
+<p><img class="plan wide" src="../assets/llm-memory-hierarchy.svg" alt="Memory hierarchy: SRAM, HBM and CPU DRAM with their bandwidth and size">
+<em>Redrawn after Figure 1 of the <a href="https://arxiv.org/abs/2205.14135">FlashAttention paper</a> by Dao et al.</em></p>
+<p>SRAM is roughly 10 times faster than HBM, but about a thousand times smaller. Not only that, but also score matrix is N×N, which is quadratic in size, and consumes a large amounts of memory! The question is if we can do the same computation, without materializing the N×N matrix and not moving data out of SRAM. That&rsquo;s the idea behind <strong>Flash Attention</strong>. It computes everything in a single fused kernel, working on small tiles of Q, K and V that fit in SRAM, and updates a running state as each tile arrives. In the end, it produces exactly the same output as standard attention, without ever writing the N×N matrix to HBM. </p>
+<p><img class="plan wide" src="../assets/llm-flash-attention-tiling.svg" alt="FlashAttention processing blocks of Q, K and V in SRAM">
+<em>Redrawn after Figure 1 of the <a href="https://arxiv.org/abs/2205.14135">FlashAttention paper</a> by Dao et al.</em></p>
+<p>Let&rsquo;s go through the steps in detail. The only tricky part is how the softmax is computed in this new setting, so let&rsquo;s start there.</p>
+<p>Softmax turns a row of scores \(s_1, \dots, s_N\) into weights that are positive and add up to 1:</p>
+<p>\[
+p_j = \frac{e^{s_j}}{\sum_{k=1}^{N} e^{s_k}}
+\]</p>
+<p>The problem is that the exponential grows very fast. In 16-bit floating point, the largest representable number is 65504, and \(e^{12} \approx 162755\) is already too big, so a score of 12 gives <code>inf</code>, and the result becomes <code>NaN</code>. The standard fix is to subtract the largest score from every score before taking the exponential:</p>
+<p>\[
+m = \max_{j} s_j, \qquad p_j = \frac{e^{s_j - m}}{\sum_{k=1}^{N} e^{s_k - m}}
+\]</p>
+<p>This doesn&rsquo;t change the result, because the factor \(e^{-m}\) appears in both the numerator and the denominator and cancels out:</p>
+<p>\[
+\frac{e^{s_j - m}}{\sum_k e^{s_k - m}} = \frac{e^{-m}\, e^{s_j}}{e^{-m} \sum_k e^{s_k}} = \frac{e^{s_j}}{\sum_k e^{s_k}}
+\]</p>
+<p>But now the largest exponent is \(e^{0} = 1\) and all the others are smaller, so nothing can overflow, and the denominator is at least 1, so we never divide by zero. </p>
+<p>To compute \(p_j\) we need \(m\) and the sum \(\sum_k e^{s_k - m}\) over the whole row, and then the output of the row is \(o = \sum_j p_j v_j\). Flash attention never sees the whole row at once. looking at the picture, in the outer loop only one block of \(K^\top\) is in SRAM at a time, so we only see a small piece of each row of scores. </p>
+<p>The idea is to keep a small running state for each row (each query), and update it every time a new block of keys arrives. Let&rsquo;s introduce some notation and look at how this can be done more rigorously: </p>
+<ul>
+<li>\(m\): the largest score seen so far,</li>
+<li>\(\ell\): the running sum of \(e^{s_k - m}\),</li>
+<li>\(\tilde{o}\): the running weighted sum of the values, \(\sum_k e^{s_k - m}\, v_k\), which is not divided by anything yet.</li>
+</ul>
+<p>Before any block, \(m^{(0)} = -\infty\), \(\ell^{(0)} = 0\) and \(\tilde{o}^{(0)} = 0\). When the \(t\)-th block of keys \(\mathcal{B}_t\) arrives, with scores \(s_k\) and values \(v_k\) for \(k \in \mathcal{B}_t\), we update:</p>
+<p>\[
+\begin{aligned}
+m^{(t)} &amp;= \max\Big(m^{(t-1)},\ \max_{k \in \mathcal{B}_t} s_k\Big) \\
+\ell^{(t)} &amp;= e^{\,m^{(t-1)} - m^{(t)}}\, \ell^{(t-1)} + \sum_{k \in \mathcal{B}_t} e^{\,s_k - m^{(t)}} \\
+\tilde{o}^{(t)} &amp;= e^{\,m^{(t-1)} - m^{(t)}}\, \tilde{o}^{(t-1)} + \sum_{k \in \mathcal{B}_t} e^{\,s_k - m^{(t)}}\, v_k
+\end{aligned}
+\]</p>
+<p>Let&rsquo;s see what the update does. The new block may contain a score that is larger than anything we&rsquo;ve seen, so the maximum changes from \(m^{(t-1)}\) to \(m^{(t)}\). Everything we accumulated so far was computed relative to the old maximum. The factor \(e^{m^{(t-1)} - m^{(t)}}\) rescales it so that it is relative to the new maximum. If the maximum doesn&rsquo;t change, the factor is \(e^0 = 1\), and we simply add the new terms. You can see that after every block, the running state is exactly what the stable softmax would have computed on the keys seen so far. </p>
+<p>After the last block \(T\), we divide once:</p>
+<p>\[
+o = \frac{\tilde{o}^{(T)}}{\ell^{(T)}}
+\]</p>
+<p>Here \(o\) is the output vector for a single query, in other words one row of \(O = PV\). In our earlier example, the row for &ldquo;made&rdquo; is what we use to update its embedding. It is the same output that standard attention gives. After the last block we have seen every key in the row, so \(m^{(T)}\) is the true maximum \(m\), and the division gives us:</p>
+<p>\[
+o = \frac{\tilde{o}^{(T)}}{\ell^{(T)}} = \frac{\sum_k e^{s_k - m}\, v_k}{\sum_k e^{s_k - m}} = \sum_k p_k\, v_k
+\]</p>
+<p>So the same math is done as before, but the \(N \times N\) matrices are never written to or read from HBM. The memory used drops from \(O(N^2)\) to \(O(N)\), and since HBM was the bottleneck, the whole thing is faster, even though the number of operations is the same. </p>
+<h2>Summary</h2>
+<p>In this blog post, we briefly explained some of the systems challenges involved in LLM inference and gained a little bit of insight into how they internally work. If you are interested in this topic, I recommend checking the following resources: </p>
+<ul>
+<li><strong><a href="https://github.com/sgl-project/mini-sglang">Mini-SGLang</a></strong>: a compact implementation of SGLang in about 5,000 lines of Python.</li>
+<li><strong><a href="https://github.com/jmaczan/tiny-vllm">tiny-vllm</a></strong>: an inference engine in C++ and CUDA, with a course that walks you through building it from scratch.</li>
+<li><strong><a href="https://github.com/skyzh/tiny-llm">tiny-llm</a></strong>: a hands-on course for systems engineers who want to understand LLM inference end to end.</li>
+</ul>
+    </article>
+    <p class="back"><a href="index.html">All posts</a></p>
+    </main>
+  </div>
+</body>
+</html>

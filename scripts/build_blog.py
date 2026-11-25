@@ -13,6 +13,7 @@ Write a post as posts/my-title.md:
     such as assets/photo.png.
 
 Set draft: true to keep a post out of the build.
+Set math: true to render LaTeX written as $...$ or $$...$$.
 Set redirect_from: old-slug to keep an old URL working after a rename.
 posts/template.md is a draft. Copy it for a new post.
 
@@ -93,6 +94,20 @@ MD = markdown.Markdown(
 )
 
 
+# Code spans are matched first so that a "$" inside them is left alone.
+MATH_RE = re.compile(
+    r"(?P<code>```.*?```|`[^`\n]+`)"
+    r"|\$\$(?P<display>.+?)\$\$"
+    r"|(?<![\\$])\$(?P<inline>[^$\n]+?)\$",
+    re.S,
+)
+
+MATHJAX = (
+    '  <script defer '
+    'src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>'
+)
+
+
 def rel(path: str) -> str:
     return "../" + path
 
@@ -131,6 +146,7 @@ def parse_post(path: Path) -> dict:
         "draft": meta.get("draft", "").lower() in {"true", "yes", "1"},
         "redirect_from": meta.get("redirect_from", ""),
         "slug": slug,
+        "math": meta.get("math", "").lower() in {"true", "yes", "1"},
         "body": parts[2].strip() + "\n",
         "source": path.name,
     }
@@ -153,9 +169,25 @@ def load_posts() -> list[dict]:
     return posts
 
 
-def render_body(source: str) -> str:
+def render_body(source: str, math: bool = False) -> str:
+    formulas: list[str] = []
+
+    def stash(match: re.Match) -> str:
+        if match["code"]:
+            return match["code"]
+        if match["display"] is not None:
+            tex = "\\[" + match["display"] + "\\]"
+        else:
+            tex = "\\(" + match["inline"] + "\\)"
+        formulas.append(html.escape(tex, quote=False))
+        return f"@@MATH{len(formulas) - 1}@@"
+
+    # Markdown would eat backslashes and underscores, so hide the LaTeX from it.
+    if math:
+        source = MATH_RE.sub(stash, source)
     MD.reset()
     rendered = MD.convert(source)
+    rendered = re.sub(r"@@MATH(\d+)@@", lambda m: formulas[int(m[1])], rendered)
     return rendered.replace('src="assets/', 'src="../assets/')
 
 
@@ -225,6 +257,7 @@ def shell(
     image: str = "",
     og_type: str = "website",
     json_ld: str = "",
+    math: bool = False,
 ) -> str:
     home_current = ' aria-current="page"' if current == "home" else ""
     blog_current = ' aria-current="page"' if current == "blog" else ""
@@ -266,7 +299,8 @@ __MAIN__
         .replace(
             "__SOCIAL__",
             social_meta(og_title or title, description, url, image, og_type).rstrip("\n")
-            + (f"\n{json_ld}" if json_ld else ""),
+            + (f"\n{json_ld}" if json_ld else "")
+            + (f"\n{MATHJAX}" if math else ""),
         )
         .replace("__FONTS__", FONTS)
         .replace("__CSS__", rel("style.css"))
@@ -317,7 +351,7 @@ def render_post(post: dict) -> str:
         "    <article>\n"
         f'      <p class="post-date">{format_date(post["date"])}</p>\n'
         "      <h1>" + html.escape(post["title"]) + "</h1>\n"
-        "      " + render_body(post["body"]) + "\n"
+        "      " + render_body(post["body"], post["math"]) + "\n"
         "    </article>\n"
         '    <p class="back"><a href="index.html">All posts</a></p>'
     )
@@ -332,6 +366,7 @@ def render_post(post: dict) -> str:
         image=post["image"],
         og_type="article",
         json_ld=post_json_ld(post, description),
+        math=post["math"],
     )
 
 

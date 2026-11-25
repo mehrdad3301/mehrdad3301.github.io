@@ -308,6 +308,14 @@ h1 {
     width: min(640px, 100%);
 }
 
+.prose mjx-container[display="true"] {
+    text-align: center;
+    text-align-last: auto;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
 .prose img + em {
     display: block;
     max-width: 640px;
