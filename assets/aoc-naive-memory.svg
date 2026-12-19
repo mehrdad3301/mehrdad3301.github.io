@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#f8f8f8"/>
+<text x="30.0" y="46.0" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="28" font-weight="400" fill="#172033">Memory needed to store the fully expanded grid</text>
+<text x="30.0" y="78.0" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" fill="#64748b">19 × 19 blueprints, one bit per cell. Each expansion multiplies the cell count by 361 (log scale)</text>
+<line x1="120" y1="470.0" x2="960" y2="470.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="476.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 B</text>
+<line x1="120" y1="424.3" x2="960" y2="424.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="430.3" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 KB</text>
+<line x1="120" y1="378.7" x2="960" y2="378.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="384.7" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 MB</text>
+<line x1="120" y1="333.0" x2="960" y2="333.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="339.0" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 GB</text>
+<line x1="120" y1="287.4" x2="960" y2="287.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="293.4" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 TB</text>
+<line x1="120" y1="241.7" x2="960" y2="241.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="247.7" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 PB</text>
+<line x1="120" y1="196.1" x2="960" y2="196.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="202.1" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 EB</text>
+<line x1="120" y1="150.4" x2="960" y2="150.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="106.0" y="156.4" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 ZB</text>
+<path d="M138.7,470 V448.8 Q138.7,444.8 142.7,444.8 H190.7 Q194.7,444.8 194.7,448.8 V470 Z" fill="#3b82f6"/>
+<text x="166.7" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">0</text>
+<path d="M232.0,470 V409.9 Q232.0,405.9 236.0,405.9 H284.0 Q288.0,405.9 288.0,409.9 V470 Z" fill="#3b82f6"/>
+<text x="260.0" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">1</text>
+<path d="M325.3,470 V371.0 Q325.3,367.0 329.3,367.0 H377.3 Q381.3,367.0 381.3,371.0 V470 Z" fill="#3b82f6"/>
+<text x="353.3" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">2</text>
+<path d="M418.7,470 V332.1 Q418.7,328.1 422.7,328.1 H470.7 Q474.7,328.1 474.7,332.1 V470 Z" fill="#3b82f6"/>
+<text x="446.7" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">3</text>
+<text x="446.7" y="352.1" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">2.1 GB</text>
+<path d="M512.0,470 V293.1 Q512.0,289.1 516.0,289.1 H564.0 Q568.0,289.1 568.0,293.1 V470 Z" fill="#ef4444"/>
+<text x="540.0" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">4</text>
+<text x="540.0" y="279.1" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#172033">766 GB</text>
+<path d="M605.3,470 V254.2 Q605.3,250.2 609.3,250.2 H657.3 Q661.3,250.2 661.3,254.2 V470 Z" fill="#ef4444"/>
+<text x="633.3" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">5</text>
+<path d="M698.7,470 V215.3 Q698.7,211.3 702.7,211.3 H750.7 Q754.7,211.3 754.7,215.3 V470 Z" fill="#ef4444"/>
+<text x="726.7" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">6</text>
+<path d="M792.0,470 V176.4 Q792.0,172.4 796.0,172.4 H844.0 Q848.0,172.4 848.0,176.4 V470 Z" fill="#ef4444"/>
+<text x="820.0" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">7</text>
+<path d="M885.3,470 V137.5 Q885.3,133.5 889.3,133.5 H937.3 Q941.3,133.5 941.3,137.5 V470 Z" fill="#ef4444"/>
+<text x="913.3" y="496.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#172033">8</text>
+<text x="913.3" y="123.5" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#172033">13 ZB</text>
+<line x1="120" y1="470" x2="960" y2="470" stroke="#64748b" stroke-width="1.5"/>
+<text x="540.0" y="540.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#64748b">number of expansions k (the grid is 19<tspan baseline-shift="super" font-size="12">k+1</tspan> cells wide)</text>
+<line x1="120" y1="314.7" x2="960" y2="314.7" stroke="#172033" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="128.0" y="305.7" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#172033">16 GB, a laptop's RAM</text>
+<text x="913.3" y="516.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#172033">the puzzle</text>
+<rect x="120" y="577" width="16" height="16" rx="3" fill="#3b82f6"/>
+<text x="146.0" y="590.0" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#172033">fits in a laptop's RAM</text>
+<rect x="380" y="577" width="16" height="16" rx="3" fill="#ef4444"/>
+<text x="406.0" y="590.0" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#172033">does not fit</text>
+</svg>

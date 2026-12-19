@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="690" viewBox="0 0 600 690">
+<rect width="600" height="690" fill="#f8f8f8"/>
+<g opacity="0.8">
+<path d="M44.00,545.00 L396.00,425.00 L596.00,577.00 L244.00,697.00 Z" fill="#fff7f0"/>
+<path d="M308.00,455.00 L396.00,425.00 L446.00,463.00 L358.00,493.00 Z" fill="#cbd5e1"/>
+<path d="M94.00,583.00 L182.00,553.00 L232.00,591.00 L144.00,621.00 Z" fill="#cbd5e1"/>
+<path d="M358.00,493.00 L446.00,463.00 L496.00,501.00 L408.00,531.00 Z" fill="#cbd5e1"/>
+<path d="M232.00,591.00 L320.00,561.00 L370.00,599.00 L282.00,629.00 Z" fill="#cbd5e1"/>
+<path d="M282.00,629.00 L370.00,599.00 L420.00,637.00 L332.00,667.00 Z" fill="#cbd5e1"/>
+<path d="M370.00,599.00 L458.00,569.00 L508.00,607.00 L420.00,637.00 Z" fill="#cbd5e1"/>
+<line x1="44.00" y1="545.00" x2="396.00" y2="425.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="44.00" y1="545.00" x2="244.00" y2="697.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="94.00" y1="583.00" x2="446.00" y2="463.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="132.00" y1="515.00" x2="332.00" y2="667.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="144.00" y1="621.00" x2="496.00" y2="501.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="220.00" y1="485.00" x2="420.00" y2="637.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="194.00" y1="659.00" x2="546.00" y2="539.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="308.00" y1="455.00" x2="508.00" y2="607.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="244.00" y1="697.00" x2="596.00" y2="577.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+<line x1="396.00" y1="425.00" x2="596.00" y2="577.00" stroke="#f4b98a" stroke-width="1.0" stroke-linecap="round" />
+</g>
+<g opacity="0.75">
+<line x1="113.00" y1="549.00" x2="201.00" y2="519.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="201.00" y1="519.00" x2="251.00" y2="557.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="201.00" y1="519.00" x2="289.00" y2="489.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="289.00" y1="489.00" x2="339.00" y2="527.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="251.00" y1="557.00" x2="339.00" y2="527.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="339.00" y1="527.00" x2="389.00" y2="565.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="213.00" y1="625.00" x2="263.00" y2="663.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="389.00" y1="565.00" x2="477.00" y2="535.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<line x1="477.00" y1="535.00" x2="527.00" y2="573.00" stroke="#3f4a45" stroke-width="1.4" stroke-linecap="round" />
+<ellipse cx="113.00" cy="549.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="201.00" cy="519.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="289.00" cy="489.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="251.00" cy="557.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="339.00" cy="527.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="213.00" cy="625.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="389.00" cy="565.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="477.00" cy="535.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="263.00" cy="663.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+<ellipse cx="527.00" cy="573.00" rx="5.00" ry="3.00" fill="#3f4a45" stroke="#ffffff" stroke-width="1.25" opacity="1.0"/>
+</g>
+<text x="44.0" y="427.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#172033" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">cells</text>
+<text x="44.0" y="447.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">Dijkstra runs on these</text>
+<line x1="113.00" y1="549.00" x2="113.00" y2="209.00" stroke="#94a3b8" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+<line x1="201.00" y1="519.00" x2="201.00" y2="179.00" stroke="#94a3b8" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+<line x1="289.00" y1="489.00" x2="289.00" y2="149.00" stroke="#94a3b8" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+<line x1="213.00" y1="625.00" x2="213.00" y2="285.00" stroke="#94a3b8" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+<line x1="477.00" y1="535.00" x2="477.00" y2="195.00" stroke="#94a3b8" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+<line x1="263.00" y1="663.00" x2="263.00" y2="323.00" stroke="#94a3b8" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+<line x1="527.00" y1="573.00" x2="527.00" y2="233.00" stroke="#94a3b8" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+<g opacity="1.0">
+<path d="M44.00,205.00 L396.00,85.00 L596.00,237.00 L244.00,357.00 Z" fill="#f3fbf0"/>
+<path d="M308.00,115.00 L396.00,85.00 L446.00,123.00 L358.00,153.00 Z" fill="#cbd5e1"/>
+<path d="M94.00,243.00 L182.00,213.00 L232.00,251.00 L144.00,281.00 Z" fill="#cbd5e1"/>
+<path d="M358.00,153.00 L446.00,123.00 L496.00,161.00 L408.00,191.00 Z" fill="#cbd5e1"/>
+<path d="M232.00,251.00 L320.00,221.00 L370.00,259.00 L282.00,289.00 Z" fill="#cbd5e1"/>
+<path d="M282.00,289.00 L370.00,259.00 L420.00,297.00 L332.00,327.00 Z" fill="#cbd5e1"/>
+<path d="M370.00,259.00 L458.00,229.00 L508.00,267.00 L420.00,297.00 Z" fill="#cbd5e1"/>
+<line x1="44.00" y1="205.00" x2="396.00" y2="85.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="44.00" y1="205.00" x2="244.00" y2="357.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="94.00" y1="243.00" x2="446.00" y2="123.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="132.00" y1="175.00" x2="332.00" y2="327.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="144.00" y1="281.00" x2="496.00" y2="161.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="220.00" y1="145.00" x2="420.00" y2="297.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="194.00" y1="319.00" x2="546.00" y2="199.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="308.00" y1="115.00" x2="508.00" y2="267.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="244.00" y1="357.00" x2="596.00" y2="237.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+<line x1="396.00" y1="85.00" x2="596.00" y2="237.00" stroke="#a9dc96" stroke-width="1.0" stroke-linecap="round" />
+</g>
+<g opacity="1.0">
+<path d="M113.00,209.00 Q168.00,202.36 201.00,179.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M113.00,209.00 Q223.00,195.72 289.00,149.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M113.00,209.00 Q289.28,240.28 477.00,195.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M113.00,209.00 Q345.08,176.12 527.00,233.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M201.00,179.00 Q256.00,172.36 289.00,149.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M201.00,179.00 Q322.28,216.92 477.00,195.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M201.00,179.00 Q327.92,242.52 527.00,233.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M289.00,149.00 Q355.28,193.56 477.00,195.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M289.00,149.00 Q360.92,219.16 527.00,233.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M213.00,285.00 Q257.36,297.40 263.00,323.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<path d="M477.00,195.00 Q482.64,220.60 527.00,233.00" fill="none" stroke="#172033" stroke-width="1.6" opacity="0.85"/>
+<ellipse cx="113.00" cy="209.00" rx="7.00" ry="4.20" fill="#3f4a45" stroke="#ffffff" stroke-width="1.75" opacity="1.0"/>
+<ellipse cx="201.00" cy="179.00" rx="7.00" ry="4.20" fill="#3f4a45" stroke="#ffffff" stroke-width="1.75" opacity="1.0"/>
+<ellipse cx="289.00" cy="149.00" rx="7.00" ry="4.20" fill="#3f4a45" stroke="#ffffff" stroke-width="1.75" opacity="1.0"/>
+<ellipse cx="213.00" cy="285.00" rx="7.00" ry="4.20" fill="#3f4a45" stroke="#ffffff" stroke-width="1.75" opacity="1.0"/>
+<ellipse cx="477.00" cy="195.00" rx="7.00" ry="4.20" fill="#3f4a45" stroke="#ffffff" stroke-width="1.75" opacity="1.0"/>
+<ellipse cx="263.00" cy="323.00" rx="7.00" ry="4.20" fill="#3f4a45" stroke="#ffffff" stroke-width="1.75" opacity="1.0"/>
+<ellipse cx="527.00" cy="233.00" rx="7.00" ry="4.20" fill="#3f4a45" stroke="#ffffff" stroke-width="1.75" opacity="1.0"/>
+<ellipse cx="162.5" cy="198.2" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="162.5" y="202.7" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">1</text>
+<ellipse cx="212.0" cy="187.4" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="212.0" y="191.9" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">2</text>
+<ellipse cx="292.1" cy="221.1" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="292.1" y="225.6" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">5</text>
+<ellipse cx="332.5" cy="198.6" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="332.5" y="203.1" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">6</text>
+<ellipse cx="250.5" cy="168.2" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="250.5" y="172.7" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">1</text>
+<ellipse cx="330.6" cy="202.0" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="330.6" y="206.5" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">4</text>
+<ellipse cx="346.0" cy="224.3" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="346.0" y="228.8" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">5</text>
+<ellipse cx="369.1" cy="182.8" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="369.1" y="187.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">3</text>
+<ellipse cx="384.5" cy="205.1" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="384.5" y="209.6" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">4</text>
+<ellipse cx="247.7" cy="300.7" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="247.7" y="305.2" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">1</text>
+<ellipse cx="492.3" cy="217.3" rx="10" ry="8" fill="#ffffff" stroke="#172033" stroke-width="1"/>
+<text x="492.3" y="221.8" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#172033">1</text>
+</g>
+<text x="44.0" y="87.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#172033" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">level 1</text>
+<text x="44.0" y="107.0" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">distances between boundary cells</text>
+</svg>

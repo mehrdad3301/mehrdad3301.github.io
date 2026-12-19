@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540">
+<rect width="1000" height="540" fill="#f8f8f8"/>
+<text x="30" y="46" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="28" fill="#172033">Expanding room 2, step by step</text>
+<text x="30" y="78" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" fill="#64748b">Each step replaces every character with its expansion; the last step swaps in tiles</text>
+<rect x="30.0" y="120.0" width="176.0" height="176.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="118.0" y="237.9" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="84" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="30.0" y="120.0" width="176.0" height="176.0" fill="none" stroke="#172033" stroke-width="4"/>
+<rect x="284.7" y="120.0" width="88.0" height="88.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="328.7" y="179.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="42" font-weight="700" fill="#92400e">9</text>
+<rect x="372.7" y="120.0" width="88.0" height="88.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="416.7" y="179.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="42" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="284.7" y="208.0" width="88.0" height="88.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="328.7" y="267.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="42" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="372.7" y="208.0" width="88.0" height="88.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="416.7" y="267.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="42" font-weight="700" fill="#92400e">9</text>
+<line x1="372.7" y1="120" x2="372.7" y2="296" stroke="#172033" stroke-width="0.8"/>
+<line x1="284.6666666666667" y1="208.0" x2="460.6666666666667" y2="208.0" stroke="#172033" stroke-width="0.8"/>
+<rect x="284.7" y="120.0" width="176.0" height="176.0" fill="none" stroke="#172033" stroke-width="4"/>
+<rect x="539.3" y="120.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="561.3" y="149.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="583.3" y="120.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="605.3" y="149.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<rect x="627.3" y="120.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="649.3" y="149.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<rect x="671.3" y="120.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="693.3" y="149.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="539.3" y="164.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="561.3" y="193.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="583.3" y="164.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="605.3" y="193.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<rect x="627.3" y="164.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="649.3" y="193.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="671.3" y="164.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="693.3" y="193.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<rect x="539.3" y="208.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="561.3" y="237.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<rect x="583.3" y="208.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="605.3" y="237.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="627.3" y="208.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="649.3" y="237.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="671.3" y="208.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="693.3" y="237.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<rect x="539.3" y="252.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="561.3" y="281.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="583.3" y="252.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="605.3" y="281.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<rect x="627.3" y="252.0" width="44.0" height="44.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="649.3" y="281.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="671.3" y="252.0" width="44.0" height="44.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<text x="693.3" y="281.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#92400e">9</text>
+<line x1="583.3" y1="120" x2="583.3" y2="296" stroke="#172033" stroke-width="0.8"/>
+<line x1="539.3333333333334" y1="164.0" x2="715.3333333333334" y2="164.0" stroke="#172033" stroke-width="0.8"/>
+<line x1="627.3" y1="120" x2="627.3" y2="296" stroke="#172033" stroke-width="2.0"/>
+<line x1="539.3333333333334" y1="208.0" x2="715.3333333333334" y2="208.0" stroke="#172033" stroke-width="2.0"/>
+<line x1="671.3" y1="120" x2="671.3" y2="296" stroke="#172033" stroke-width="0.8"/>
+<line x1="539.3333333333334" y1="252.0" x2="715.3333333333334" y2="252.0" stroke="#172033" stroke-width="0.8"/>
+<rect x="539.3" y="120.0" width="176.0" height="176.0" fill="none" stroke="#172033" stroke-width="4"/>
+<rect x="794.0" y="120.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="120.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="120.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="120.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="120.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="120.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="120.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="120.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="794.0" y="142.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="142.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="142.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="142.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="142.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="142.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="142.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="142.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="794.0" y="164.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="164.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="164.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="164.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="164.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="164.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="164.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="164.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="794.0" y="186.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="186.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="186.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="186.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="186.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="186.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="186.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="186.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="794.0" y="208.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="208.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="208.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="208.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="208.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="208.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="208.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="208.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="794.0" y="230.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="230.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="230.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="230.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="230.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="230.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="230.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="230.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="794.0" y="252.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="252.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="252.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="252.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="252.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="252.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="252.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="252.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="794.0" y="274.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="816.0" y="274.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="838.0" y="274.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="860.0" y="274.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<rect x="882.0" y="274.0" width="22.0" height="22.0" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="904.0" y="274.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="926.0" y="274.0" width="22.0" height="22.0" fill="#172033" stroke="none" stroke-width="0"/>
+<rect x="948.0" y="274.0" width="22.0" height="22.0" fill="#fde68a" stroke="none" stroke-width="0"/>
+<line x1="838.0" y1="120" x2="838.0" y2="296" stroke="#f8f8f8" stroke-width="2.5"/>
+<line x1="794.0" y1="164.0" x2="970.0" y2="164.0" stroke="#f8f8f8" stroke-width="2.5"/>
+<line x1="882.0" y1="120" x2="882.0" y2="296" stroke="#f8f8f8" stroke-width="5"/>
+<line x1="794.0" y1="208.0" x2="970.0" y2="208.0" stroke="#f8f8f8" stroke-width="5"/>
+<line x1="926.0" y1="120" x2="926.0" y2="296" stroke="#f8f8f8" stroke-width="2.5"/>
+<line x1="794.0" y1="252.0" x2="970.0" y2="252.0" stroke="#f8f8f8" stroke-width="2.5"/>
+<rect x="794.0" y="120.0" width="176.0" height="176.0" fill="none" stroke="#172033" stroke-width="4"/>
+<text x="118.0" y="330.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" fill="#172033">start: 2</text>
+<text x="118.0" y="354.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">1 × 1 characters</text>
+<text x="372.7" y="330.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" fill="#172033">expand once</text>
+<text x="372.7" y="354.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">2 × 2 characters</text>
+<text x="627.3" y="330.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" fill="#172033">expand twice</text>
+<text x="627.3" y="354.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">4 × 4 characters</text>
+<text x="882.0" y="330.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" fill="#172033">swap in tiles</text>
+<text x="882.0" y="354.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">8 × 8 cells</text>
+<line x1="214.0" y1="208.0" x2="270.7" y2="208.0" stroke="#64748b" stroke-width="2.5"/>
+<path d="M278.7,208.0 l-12,-7 v14 z" fill="#64748b"/>
+<text x="245.3" y="194.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#64748b">expand</text>
+<line x1="468.7" y1="208.0" x2="525.3" y2="208.0" stroke="#64748b" stroke-width="2.5"/>
+<path d="M533.3,208.0 l-12,-7 v14 z" fill="#64748b"/>
+<text x="500.0" y="194.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#64748b">expand</text>
+<line x1="723.3" y1="208.0" x2="780.0" y2="208.0" stroke="#64748b" stroke-width="2.5"/>
+<path d="M788.0,208.0 l-12,-7 v14 z" fill="#64748b"/>
+<text x="754.7" y="194.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#64748b">tile</text>
+<line x1="30" y1="394" x2="970" y2="394" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="30.0" y="426.0" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" fill="#172033">Blueprints</text>
+<text x="250.0" y="426.0" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1d4ed8">Room 2</text>
+<rect x="350.0" y="398.0" width="34.0" height="34.0" fill="#fde68a" stroke="#172033" stroke-width="1"/>
+<text x="367.0" y="421.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#92400e">9</text>
+<rect x="480.0" y="398.0" width="34.0" height="34.0" fill="#dbeafe" stroke="#172033" stroke-width="1"/>
+<rect x="384.0" y="398.0" width="34.0" height="34.0" fill="#dbeafe" stroke="#172033" stroke-width="1"/>
+<text x="401.0" y="421.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="514.0" y="398.0" width="34.0" height="34.0" fill="#172033" stroke="#172033" stroke-width="1"/>
+<rect x="350.0" y="432.0" width="34.0" height="34.0" fill="#dbeafe" stroke="#172033" stroke-width="1"/>
+<text x="367.0" y="455.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="480.0" y="432.0" width="34.0" height="34.0" fill="#dbeafe" stroke="#172033" stroke-width="1"/>
+<rect x="384.0" y="432.0" width="34.0" height="34.0" fill="#fde68a" stroke="#172033" stroke-width="1"/>
+<text x="401.0" y="455.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#92400e">9</text>
+<rect x="514.0" y="432.0" width="34.0" height="34.0" fill="#172033" stroke="#172033" stroke-width="1"/>
+<text x="384.0" y="492.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b">expansion</text>
+<text x="514.0" y="492.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b">tile</text>
+<rect x="350.0" y="398.0" width="68.0" height="68.0" fill="none" stroke="#172033" stroke-width="2.5"/>
+<rect x="480.0" y="398.0" width="68.0" height="68.0" fill="none" stroke="#172033" stroke-width="2.5"/>
+<text x="620.0" y="426.0" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#92400e">Room 9</text>
+<rect x="720.0" y="398.0" width="34.0" height="34.0" fill="#dbeafe" stroke="#172033" stroke-width="1"/>
+<text x="737.0" y="421.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="850.0" y="398.0" width="34.0" height="34.0" fill="#fde68a" stroke="#172033" stroke-width="1"/>
+<rect x="754.0" y="398.0" width="34.0" height="34.0" fill="#fde68a" stroke="#172033" stroke-width="1"/>
+<text x="771.0" y="421.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#92400e">9</text>
+<rect x="884.0" y="398.0" width="34.0" height="34.0" fill="#fde68a" stroke="#172033" stroke-width="1"/>
+<rect x="720.0" y="432.0" width="34.0" height="34.0" fill="#dbeafe" stroke="#172033" stroke-width="1"/>
+<text x="737.0" y="455.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#1d4ed8">2</text>
+<rect x="850.0" y="432.0" width="34.0" height="34.0" fill="#172033" stroke="#172033" stroke-width="1"/>
+<rect x="754.0" y="432.0" width="34.0" height="34.0" fill="#fde68a" stroke="#172033" stroke-width="1"/>
+<text x="771.0" y="455.0" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#92400e">9</text>
+<rect x="884.0" y="432.0" width="34.0" height="34.0" fill="#fde68a" stroke="#172033" stroke-width="1"/>
+<text x="754.0" y="492.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b">expansion</text>
+<text x="884.0" y="492.0" text-anchor="middle" font-family="Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b">tile</text>
+<rect x="720.0" y="398.0" width="68.0" height="68.0" fill="none" stroke="#172033" stroke-width="2.5"/>
+<rect x="850.0" y="398.0" width="68.0" height="68.0" fill="none" stroke="#172033" stroke-width="2.5"/>
+</svg>
